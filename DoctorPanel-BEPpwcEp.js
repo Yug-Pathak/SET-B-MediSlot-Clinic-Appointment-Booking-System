@@ -1,0 +1,1 @@
+import{j as e}from"./index-CBdwnBpJ.js";function a(){return e.jsxs("main",{className:"page",children:[e.jsx("h1",{children:"Doctor Panel"}),e.jsx("section",{className:"panel",children:e.jsx("p",{children:"Doctor tools and status updates will appear here."})})]})}export{a as default};
